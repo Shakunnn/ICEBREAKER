@@ -1,0 +1,21 @@
+{
+  "name": "icebreaker",
+  "private": true,
+  "version": "1.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "preview": "vite preview --host 127.0.0.1",
+    "smoke": "node tests/browser.mjs",
+    "dev:offline": "vite build --watch"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.4",
+    "playwright-core": "1.63.0",
+    "tsx": "4.23.13",
+    "typescript": "5.9.3",
+    "vite": "6.4.3"
+  }
+}
